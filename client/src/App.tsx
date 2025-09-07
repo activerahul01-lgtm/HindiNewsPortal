@@ -9,6 +9,10 @@ import Home from "@/pages/home";
 import AdminDashboard from "@/pages/admin-dashboard";
 import EPaper from "@/pages/e-paper";
 import Subscribe from "@/pages/subscribe";
+import PrivacyPolicy from "@/pages/privacy-policy";
+import TermsOfService from "@/pages/terms-of-service";
+import Contact from "@/pages/contact";
+import About from "@/pages/about";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -25,12 +29,22 @@ function Router() {
   return (
     <Switch>
       {!isAuthenticated ? (
-        <Route path="/" component={Landing} />
+        <>
+          <Route path="/" component={Landing} />
+          <Route path="/privacy-policy" component={PrivacyPolicy} />
+          <Route path="/terms-of-service" component={TermsOfService} />
+          <Route path="/contact" component={Contact} />
+          <Route path="/about" component={About} />
+        </>
       ) : (
         <>
           <Route path="/" component={Home} />
           <Route path="/e-paper" component={EPaper} />
           <Route path="/subscribe" component={Subscribe} />
+          <Route path="/privacy-policy" component={PrivacyPolicy} />
+          <Route path="/terms-of-service" component={TermsOfService} />
+          <Route path="/contact" component={Contact} />
+          <Route path="/about" component={About} />
           {user?.role === 'admin' && (
             <Route path="/admin" component={AdminDashboard} />
           )}

@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Important pages for indexing
+Allow: /privacy-policy
+Allow: /terms-of-service
+Allow: /contact
+Allow: /about
+
+# Disallow admin pages
+Disallow: /admin
+
+# Sitemap location (when available)
+# Sitemap: https://ghartak.news/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1

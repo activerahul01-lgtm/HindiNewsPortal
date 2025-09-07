@@ -58,12 +58,16 @@ export default function Footer() {
                   सब्सक्रिप्शन
                 </button>
               </Link>
-              <button className="block text-primary-foreground/80 hover:text-accent transition-colors text-left" data-testid="link-footer-mobile-app">
-                मोबाइल ऐप
-              </button>
-              <button className="block text-primary-foreground/80 hover:text-accent transition-colors text-left" data-testid="link-footer-newsletter">
-                न्यूजलेटर
-              </button>
+              <Link href="/about">
+                <button className="block text-primary-foreground/80 hover:text-accent transition-colors text-left" data-testid="link-footer-about">
+                  हमारे बारे में
+                </button>
+              </Link>
+              <Link href="/contact">
+                <button className="block text-primary-foreground/80 hover:text-accent transition-colors text-left" data-testid="link-footer-contact">
+                  संपर्क करें
+                </button>
+              </Link>
             </div>
           </div>
           
@@ -98,10 +102,34 @@ export default function Footer() {
         </div>
         
         {/* Copyright */}
-        <div className="border-t border-primary-foreground/20 mt-8 pt-8 text-center text-sm text-primary-foreground/80">
-          <p data-testid="text-footer-copyright">
-            &copy; {new Date().getFullYear()} AN NEXT MEDIA NETWORK PRIVATE LIMITED. सभी अधिकार सुरक्षित।
-          </p>
+        <div className="border-t border-primary-foreground/20 mt-8 pt-8">
+          <div className="text-center text-sm text-primary-foreground/80 mb-4">
+            <div className="flex flex-wrap justify-center gap-6 mb-4">
+              <Link href="/privacy-policy">
+                <button className="hover:text-accent transition-colors" data-testid="link-footer-privacy">
+                  गोपनीयता नीति
+                </button>
+              </Link>
+              <Link href="/terms-of-service">
+                <button className="hover:text-accent transition-colors" data-testid="link-footer-terms">
+                  सेवा की शर्तें
+                </button>
+              </Link>
+              <Link href="/contact">
+                <button className="hover:text-accent transition-colors" data-testid="link-footer-contact-bottom">
+                  संपर्क करें
+                </button>
+              </Link>
+              <Link href="/about">
+                <button className="hover:text-accent transition-colors" data-testid="link-footer-about-bottom">
+                  हमारे बारे में
+                </button>
+              </Link>
+            </div>
+            <p data-testid="text-footer-copyright">
+              &copy; {new Date().getFullYear()} AN NEXT MEDIA NETWORK PRIVATE LIMITED. सभी अधिकार सुरक्षित।
+            </p>
+          </div>
         </div>
       </div>
     </footer>
